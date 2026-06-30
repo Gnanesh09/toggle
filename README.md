@@ -1,4 +1,4 @@
-# Community Hero AI
+# Toggle 
 
 <div align="center">
 
@@ -19,9 +19,9 @@ Transforming civic issue reporting into a collaborative, AI-driven community eco
 
 # Overview
 
-Community Hero AI is an AI-powered hyperlocal civic intelligence platform that enables citizens, communities, and municipal authorities to collaboratively identify, verify, prioritize, track, and resolve public infrastructure issues.
+Toggle  is an AI-powered hyperlocal civic intelligence platform that enables citizens, communities, and municipal authorities to collaboratively identify, verify, prioritize, track, and resolve public infrastructure issues.
 
-Unlike traditional complaint systems, Community Hero AI introduces a **multi-agent AI architecture** that continuously monitors the complete lifecycle of every civic issue—from reporting to community-verified resolution.
+Unlike traditional complaint systems, Toggle  introduces a **multi-agent AI architecture** that continuously monitors the complete lifecycle of every civic issue—from reporting to community-verified resolution.
 
 The platform combines:
 
@@ -57,7 +57,7 @@ Existing reporting systems suffer from:
 - No AI assistance
 - No intelligent prioritization
 
-Community Hero AI solves these challenges through autonomous AI orchestration and community collaboration.
+Toggle  solves these challenges through autonomous AI orchestration and community collaboration.
 
 ---
 
@@ -125,7 +125,7 @@ Supports:
 
 When authorities mark an issue as resolved:
 
-Community Hero AI automatically:
+Toggle  automatically:
 
 - Notifies nearby users
 - Requests verification
